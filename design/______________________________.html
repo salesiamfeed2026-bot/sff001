@@ -1,0 +1,507 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แดชบอร์ดคำขอเสนอราคา (ฝ่ายขาย) — สยามฟีดแอนด์ฟู้ดส์</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4ceed5b01f10ed78===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-gold': '#F5C400',
+        'on-brand-gold': '#1C1917',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F7F5',
+        'light-on-background': '#1C1917',
+        'light-surface': '#F8F7F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F1ED',
+        'light-surface-container': '#ECE9E4',
+        'light-surface-container-high': '#E4E0D9',
+        'light-on-surface': '#1C1917',
+        'light-on-surface-variant': '#57534E',
+        'light-outline': '#78716C',
+        'light-outline-variant': '#E7E5E4',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFDDD9',
+        'dark-secondary': '#FCD34D',
+        'dark-on-secondary': '#451A03',
+        'dark-secondary-container': '#78350F',
+        'dark-on-secondary-container': '#FEF3C7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171412',
+        'dark-on-background': '#F5F5F4',
+        'dark-surface': '#171412',
+        'dark-surface-container-lowest': '#1F1B18',
+        'dark-surface-container-low': '#26211E',
+        'dark-surface-container': '#2E2824',
+        'dark-surface-container-high': '#38312C',
+        'dark-on-surface': '#F5F5F4',
+        'dark-on-surface-variant': '#D6D3D1',
+        'dark-outline': '#A8A29E',
+        'dark-outline-variant': '#44403C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9b_brejTr_aCyrqikdArZAB_gdVZ9PEwIUdbFXvUfhsngiip0HnEfODoBCbovGlJRsBJerymGbuXt7puNIHi52ZW23X0mOjCUw4F5nCcNpglFRPKPpx7_XyHYLRT8f1-ykVmhjCXwCqWRtu7en1OZ4HOvD_8fuJrTz4p9pM66_jtD9yujTDbXQXEfkH6ei9QYxyNwiIcX-Zld44urINaQW2ASehquTDs89POXZCphmiMvU3bBxB8yTqoO" alt="โลโก้ไก่นำโชค สยามฟีดแอนด์ฟู้ดส์" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="19724e1a74fdc6cf===../../uploads/logo1_1-31c1f8.jpg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface leading-tight">
+              แดชบอร์ดคำขอเสนอราคา (ฝ่ายขาย)
+            </h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              บริษัท สยามฟีดแอนด์ฟู้ด จำกัด • ประกาศราคาวันที่ 3 ธันวาคม 2569
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-DEFAULT text-right">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm block">ผู้ดูแลฝ่ายขาย</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">นรินทร์ ยุรยาตร์สัมพันธ์</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl flex-1">
+
+      <!-- KPI Summary Row -->
+      <section aria-label="สรุปภาพรวมคำขอเสนอราคา" class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">คำขอเสนอราคาวันนี้</span>
+            <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">request_quote</span>
+          </div>
+          <div class="flex items-baseline gap-gutter-sm">
+            <p data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface tabular-nums">14</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-success">รอติดต่อกลับ 4 ราย</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ปริมาณสินค้าที่ลูกค้าสนใจ</span>
+            <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">scale</span>
+          </div>
+          <div class="flex items-baseline gap-gutter-sm">
+            <p data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface tabular-nums">1,420</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">กก. (148 ถุง)</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">มูลค่าประมาณการรวม</span>
+            <span class="material-symbols-outlined text-headline-lg text-success" aria-hidden="true">payments</span>
+          </div>
+          <div class="flex items-baseline gap-gutter-sm">
+            <p data-design-text-token="display-lg" class="font-headline text-display-lg text-light-primary tabular-nums">฿98,450</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เรตส่งโรงงาน</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Filter & Search Toolbar -->
+      <section class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-status="all" type="button" aria-pressed="true" class="status-chip inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">ทั้งหมด (6)</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-status="pending" type="button" aria-pressed="false" class="status-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">รอติดต่อกลับ</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-status="contacted" type="button" aria-pressed="false" class="status-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">ติดต่อแล้ว</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-status="closed" type="button" aria-pressed="false" class="status-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">ยืนยันสั่งซื้อ</span>
+          </button>
+        </div>
+
+        <div class="relative w-80">
+          <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="lead-search" type="search" placeholder="ค้นหาชื่อร้าน, เบอร์โทร, เลขที่ QT..." aria-label="ค้นหาคำขอเสนอราคา" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+        </div>
+      </section>
+
+      <!-- Master-Detail Split Grid -->
+      <section class="grid grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Leads Table (7 cols) -->
+        <div class="col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <th data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant px-gutter-lg py-gutter-md">เลขที่ / ลูกค้า</th>
+                <th data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant px-gutter-md py-gutter-md">ปริมาณ</th>
+                <th data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant px-gutter-md py-gutter-md text-right">ประมาณการ</th>
+                <th data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant px-gutter-lg py-gutter-md text-right">สถานะ</th>
+              </tr>
+            </thead>
+            <tbody id="leads-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated by script -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Right: Selected Lead Inspector (5 cols) -->
+        <aside id="lead-detail" class="col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <!-- Populated by script -->
+        </aside>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var leads = [
+        {
+          id: 'QT-25691203-042',
+          customer: 'เจ๊นก ไก่สด ตลาดบางใหญ่',
+          phone: '081-456-7890',
+          lineId: '@nokchicken',
+          lang: 'ไทย',
+          callbackTime: 'ติดต่อทันที',
+          totalBags: 10,
+          totalKg: 100,
+          totalAmount: 6910,
+          status: 'pending',
+          items: [
+            { name: 'T-เนื้ออกคู่ 10 KG/ถุง', bags: 5, kg: 50, price: 64, subtotal: 3200 },
+            { name: 'T-ปีกบน 10 KG/ถุง', bags: 3, kg: 30, price: 75, subtotal: 2250 },
+            { name: 'T-น่อง 10 KG/ถุง', bags: 2, kg: 20, price: 73, subtotal: 1460 }
+          ]
+        },
+        {
+          id: 'QT-25691203-041',
+          customer: 'ร้านข้าวมันไก่โกชัย (สาขาไทรน้อย)',
+          phone: '089-234-1182',
+          lineId: 'kochai88',
+          lang: 'ไทย',
+          callbackTime: '10:00–12:00',
+          totalBags: 18,
+          totalKg: 180,
+          totalAmount: 13260,
+          status: 'pending',
+          items: [
+            { name: 'T-ไก่ C5', bags: 10, kg: 100, price: 62, subtotal: 6200 },
+            { name: 'T-สะโพก 10 KG/ถุง', bags: 8, kg: 80, price: 88, subtotal: 7040 }
+          ]
+        },
+        {
+          id: 'QT-25691203-039',
+          customer: 'Kyaw Min Wholesale (ตลาดสี่มุมเมือง)',
+          phone: '092-881-4405',
+          lineId: '@kyawmin_food',
+          lang: 'မြန်မာ',
+          callbackTime: 'ติดต่อทันที',
+          totalBags: 25,
+          totalKg: 250,
+          totalAmount: 18400,
+          status: 'contacted',
+          items: [
+            { name: 'T-เนื้ออก SBB 10 KG/ถุง', bags: 15, kg: 150, price: 74, subtotal: 11100 },
+            { name: 'T-น่อง 10 KG/ถุง', bags: 10, kg: 100, price: 73, subtotal: 7300 }
+          ]
+        },
+        {
+          id: 'QT-25691203-037',
+          customer: 'ครัวป้าแอ๊ด อาหารตามสั่ง',
+          phone: '086-773-9021',
+          lineId: '-',
+          lang: 'ไทย',
+          callbackTime: '13:00–16:00',
+          totalBags: 8,
+          totalKg: 60,
+          totalAmount: 5540,
+          status: 'contacted',
+          items: [
+            { name: 'T-ปีกกลาง 10 KG/ถุง', bags: 4, kg: 40, price: 120, subtotal: 4800 },
+            { name: 'T-ตับ 5 KG/ถุง', bags: 2, kg: 10, price: 72, subtotal: 720 }
+          ]
+        },
+        {
+          id: 'QT-25691203-035',
+          customer: 'Siam Kitchen Catering Co.',
+          phone: '082-510-3398',
+          lineId: '@siamkitchen_bkk',
+          lang: 'EN',
+          callbackTime: '10:00–12:00',
+          totalBags: 30,
+          totalKg: 300,
+          totalAmount: 22200,
+          status: 'closed',
+          items: [
+            { name: 'T-เนื้ออก SBB 10 KG/ถุง', bags: 30, kg: 300, price: 74, subtotal: 22200 }
+          ]
+        },
+        {
+          id: 'QT-25691203-033',
+          customer: 'เฮียตี๋ ไก่ย่างวิเชียรบุรี',
+          phone: '084-901-7754',
+          lineId: 'tee_grill',
+          lang: 'ไทย',
+          callbackTime: 'ติดต่อทันที',
+          totalBags: 20,
+          totalKg: 200,
+          totalAmount: 16200,
+          status: 'closed',
+          items: [
+            { name: 'T-น่องติดสะโพก 10 KG/ถุง', bags: 20, kg: 200, price: 82, subtotal: 16400 }
+          ]
+        }
+      ];
+
+      var selectedId = leads[0].id;
+      var activeStatus = 'all';
+      var query = '';
+
+      var statusMeta = {
+        pending: { label: 'รอติดต่อกลับ', cls: 'bg-light-secondary-container text-light-on-secondary-container' },
+        contacted: { label: 'ติดต่อแล้ว', cls: 'bg-brand-gold/30 text-on-brand-gold' },
+        closed: { label: 'ยืนยันสั่งซื้อ', cls: 'bg-success-container text-on-success-container' }
+      };
+
+      function fmt(n) {
+        return n.toLocaleString('en-US');
+      }
+
+      function renderTable() {
+        var tbody = document.getElementById('leads-tbody');
+        var q = query.toLowerCase();
+        var filtered = leads.filter(function (l) {
+          var matchStatus = activeStatus === 'all' || l.status === activeStatus;
+          var matchQ = !q || l.id.toLowerCase().indexOf(q) !== -1 || l.customer.toLowerCase().indexOf(q) !== -1 || l.phone.indexOf(q) !== -1;
+          return matchStatus && matchQ;
+        });
+
+        tbody.innerHTML = filtered.map(function (l) {
+          var isSelected = l.id === selectedId;
+          var st = statusMeta[l.status];
+          return (
+            '<tr data-id="' + l.id + '" class="lead-row cursor-pointer transition-colors duration-state-change ' + (isSelected ? 'bg-light-surface-container-low' : 'hover:bg-light-surface-container-low/60') + '">' +
+              '<td class="px-gutter-lg py-gutter-md">' +
+                '<div class="flex items-center gap-gutter-sm">' +
+                  '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">' + l.id + '</span>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded-sm">' + l.lang + '</span>' +
+                '</div>' +
+                '<p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + l.customer + '</p>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + l.phone + '</p>' +
+              '</td>' +
+              '<td class="px-gutter-md py-gutter-md">' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">' + l.totalKg + ' กก.</p>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + l.totalBags + ' ถุง</p>' +
+              '</td>' +
+              '<td class="px-gutter-md py-gutter-md text-right">' +
+                '<p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">฿' + fmt(l.totalAmount) + '</p>' +
+              '</td>' +
+              '<td class="px-gutter-lg py-gutter-md text-right">' +
+                '<span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full font-label text-label-sm whitespace-nowrap ' + st.cls + '">' + st.label + '</span>' +
+              '</td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        tbody.querySelectorAll('.lead-row').forEach(function (row) {
+          row.addEventListener('click', function () {
+            selectedId = row.getAttribute('data-id');
+            renderTable();
+            renderDetail();
+          });
+        });
+      }
+
+      function renderDetail() {
+        var lead = leads.find(function (l) { return l.id === selectedId; }) || leads[0];
+        var st = statusMeta[lead.status];
+        var detail = document.getElementById('lead-detail');
+
+        detail.innerHTML =
+          '<div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">' +
+            '<div>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">' + lead.id + '</span>' +
+              '<h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface leading-snug">' + lead.customer + '</h2>' +
+            '</div>' +
+            '<span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full font-label text-label-sm shrink-0 ' + st.cls + '">' + st.label + '</span>' +
+          '</div>' +
+
+          '<div class="grid grid-cols-2 gap-gutter-md">' +
+            '<div>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เบอร์โทรศัพท์</p>' +
+              '<p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">' + lead.phone + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">LINE ID</p>' +
+              '<p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + lead.lineId + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เวลาสะดวกติดต่อ</p>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">' + lead.callbackTime + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ภาษาที่ลูกค้าใช้</p>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">' + lead.lang + '</p>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="bg-light-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-sm">' +
+            '<h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">รายการสินค้าที่ขอเสนอราคา</h3>' +
+            lead.items.map(function (it) {
+              return (
+                '<div class="flex items-center justify-between gap-gutter-sm">' +
+                  '<div>' +
+                    '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">' + it.name + '</p>' +
+                    '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + it.bags + ' ถุง (' + it.kg + ' กก.) × ' + it.price + ' บาท/กก.</p>' +
+                  '</div>' +
+                  '<p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">฿' + fmt(it.subtotal) + '</p>' +
+                '</div>'
+              );
+            }).join('') +
+            '<div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">' +
+              '<span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">รวม ' + lead.totalBags + ' ถุง (' + lead.totalKg + ' กก.)</span>' +
+              '<span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">฿' + fmt(lead.totalAmount) + '</span>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="grid grid-cols-2 gap-gutter-md">' +
+            '<button type="button" data-update="contacted" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="status-action inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-md py-gutter-md rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change">' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>' +
+              '<span data-design-text-token="label-lg">บันทึกว่าติดต่อแล้ว</span>' +
+            '</button>' +
+            '<button type="button" data-update="closed" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="status-action inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container px-gutter-md py-gutter-md rounded-DEFAULT font-label text-label-lg transition-colors duration-state-change">' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>' +
+              '<span data-design-text-token="label-lg">ปิดการขาย</span>' +
+            '</button>' +
+          '</div>';
+
+        detail.querySelectorAll('.status-action').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            lead.status = btn.getAttribute('data-update');
+            renderTable();
+            renderDetail();
+          });
+        });
+      }
+
+      document.querySelectorAll('.status-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeStatus = chip.getAttribute('data-status');
+          document.querySelectorAll('.status-chip').forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'status-chip inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change'
+              : 'status-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change';
+          });
+          renderTable();
+        });
+      });
+
+      document.getElementById('lead-search').addEventListener('input', function (e) {
+        query = e.target.value || '';
+        renderTable();
+      });
+
+      renderTable();
+      renderDetail();
+    })();
+  </script>
+
+
+</body></html>

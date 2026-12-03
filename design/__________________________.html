@@ -1,0 +1,371 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ยืนยันคำขอเสนอราคา — สยามฟีดแอนด์ฟู้ดส์</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4ceed5b01f10ed78===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-gold': '#F5C400',
+        'on-brand-gold': '#1C1917',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F7F5',
+        'light-on-background': '#1C1917',
+        'light-surface': '#F8F7F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F1ED',
+        'light-surface-container': '#ECE9E4',
+        'light-surface-container-high': '#E4E0D9',
+        'light-on-surface': '#1C1917',
+        'light-on-surface-variant': '#57534E',
+        'light-outline': '#78716C',
+        'light-outline-variant': '#E7E5E4',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFDDD9',
+        'dark-secondary': '#FCD34D',
+        'dark-on-secondary': '#451A03',
+        'dark-secondary-container': '#78350F',
+        'dark-on-secondary-container': '#FEF3C7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171412',
+        'dark-on-background': '#F5F5F4',
+        'dark-surface': '#171412',
+        'dark-surface-container-lowest': '#1F1B18',
+        'dark-surface-container-low': '#26211E',
+        'dark-surface-container': '#2E2824',
+        'dark-surface-container-high': '#38312C',
+        'dark-on-surface': '#F5F5F4',
+        'dark-on-surface-variant': '#D6D3D1',
+        'dark-outline': '#A8A29E',
+        'dark-outline-variant': '#44403C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Crimson-Gold Brand Header -->
+    <header class="bg-light-primary text-light-on-primary rounded-b-xl shadow-md px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9b_brejTr_aCyrqikdArZAB_gdVZ9PEwIUdbFXvUfhsngiip0HnEfODoBCbovGlJRsBJerymGbuXt7puNIHi52ZW23X0mOjCUw4F5nCcNpglFRPKPpx7_XyHYLRT8f1-ykVmhjCXwCqWRtu7en1OZ4HOvD_8fuJrTz4p9pM66_jtD9yujTDbXQXEfkH6ei9QYxyNwiIcX-Zld44urINaQW2ASehquTDs89POXZCphmiMvU3bBxB8yTqoO" alt="โลโก้ไก่นำโชค" class="w-10 h-10 rounded-full object-cover border-2 border-brand-gold shrink-0" data-stitch-original-src="19724e1a74fdc6cf===../../uploads/logo1_1-31c1f8.jpg">
+        <div class="min-w-0">
+          <h1 id="page-title" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">
+            ยืนยันคำขอเสนอราคา
+          </h1>
+          <p id="company-name" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">
+            บริษัท สยามฟีดแอนด์ฟู้ด จำกัด
+          </p>
+        </div>
+      </div>
+
+      <!-- Language Switcher (TH / EN / MM) -->
+      <div role="group" aria-label="เลือกภาษา" class="inline-flex items-center bg-light-primary-container rounded-full p-gutter-xs shrink-0">
+        <button type="button" data-lang="th" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm bg-brand-gold text-on-brand-gold transition-colors duration-state-change">
+          ไทย
+        </button>
+        <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">
+          EN
+        </button>
+        <button type="button" data-lang="mm" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">
+          မြန်မာ
+        </button>
+      </div>
+    </header>
+
+    <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-lg flex-1">
+
+      <!-- Quote Confirmation Card -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm overflow-hidden">
+        <div class="bg-brand-gold px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div>
+            <span id="ref-label" data-design-text-token="label-sm" class="font-label text-label-sm text-on-brand-gold block">เลขที่ใบขอเสนอราคา</span>
+            <p data-design-text-token="headline-lg-mobile" class="font-mono text-headline-lg-mobile text-on-brand-gold font-bold tabular-nums whitespace-nowrap">
+              QT-25691203-042
+            </p>
+          </div>
+          <span id="status-badge" data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs bg-success-container text-on-success-container px-gutter-md py-gutter-xs rounded-full font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+            <span id="status-badge-text">ส่งคำขอแล้ว</span>
+          </span>
+        </div>
+
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+            <div>
+              <p id="next-step-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ขั้นตอนถัดไป</p>
+              <p id="next-step-value" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">ฝ่ายขายติดต่อกลับภายใน 15 นาที</p>
+            </div>
+            <div class="text-right">
+              <p id="date-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ราคาอ้างอิง</p>
+              <p id="date-value" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">3 ธ.ค. 2569</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div>
+              <p id="contact-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ผู้ติดต่อ</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">เจ๊นก ไก่สด</p>
+            </div>
+            <div>
+              <p id="phone-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เบอร์โทรติดต่อกลับ</p>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">081-456-7890</p>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">T-เนื้ออกคู่ 10 KG/ถุง</span>
+              <span id="item-1-qty" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface tabular-nums">5 ถุง</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">T-ปีกบน 10 KG/ถุง</span>
+              <span id="item-2-qty" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface tabular-nums">3 ถุง</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">T-น่อง 10 KG/ถุง</span>
+              <span id="item-3-qty" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface tabular-nums">2 ถุง</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm mt-gutter-xs border-t border-light-outline-variant">
+              <span id="total-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">ประมาณการ 10 ถุง (100 กก.)</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">฿6,910</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Quick Contact Actions -->
+      <section class="grid grid-cols-2 gap-gutter-md">
+        <a href="tel:020408244" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change px-gutter-md py-gutter-md rounded-DEFAULT font-label text-label-lg shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span id="call-btn-label" data-design-text-token="label-lg">โทรหาฝ่ายขาย</span>
+        </a>
+
+        <a href="#line" data-component-id="button-line" data-component-type="button" data-component-variant="accent" class="inline-flex items-center justify-center gap-gutter-sm bg-success text-on-success hover:opacity-90 transition-opacity duration-state-change ease-state-change px-gutter-md py-gutter-md rounded-DEFAULT font-label text-label-lg shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span id="line-btn-label" data-design-text-token="label-lg">แชท LINE</span>
+        </a>
+      </section>
+
+      <!-- Factory Gate Location Card -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg-mobile text-light-primary shrink-0" aria-hidden="true">location_on</span>
+          <div>
+            <h2 id="loc-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ที่ตั้งโรงงานสยามฟีดแอนด์ฟู้ดส์</h2>
+            <p id="loc-addr" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              85/198 ม.9 ต.บางเลน อ.บางใหญ่ จ.นนทบุรี 11140
+            </p>
+            <p id="loc-tel" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">
+              โทร. 02-0408244 • เปิดบริการ 06:00–17:00 น.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Return to Catalog -->
+      <div class="mt-auto pt-gutter-sm">
+        <!-- COMPONENT: button-secondary -->
+        <a href="../order-catalog-v2/OrderCatalogModern.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change px-gutter-xl py-gutter-md rounded-DEFAULT font-label text-label-lg shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+          <span id="back-btn-label" data-design-text-token="label-lg">กลับไปเลือกสินค้าเพิ่มเติม</span>
+        </a>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var i18n = {
+        th: {
+          pageTitle: 'ยืนยันคำขอเสนอราคา',
+          companyName: 'บริษัท สยามฟีดแอนด์ฟู้ด จำกัด',
+          refLabel: 'เลขที่ใบขอเสนอราคา',
+          statusBadge: 'ส่งคำขอแล้ว',
+          nextStepLabel: 'ขั้นตอนถัดไป',
+          nextStepValue: 'ฝ่ายขายติดต่อกลับภายใน 15 นาที',
+          dateLabel: 'ราคาอ้างอิง',
+          dateValue: '3 ธ.ค. 2569',
+          contactLabel: 'ผู้ติดต่อ',
+          phoneLabel: 'เบอร์โทรติดต่อกลับ',
+          bags: 'ถุง',
+          totalLabel: 'ประมาณการ 10 ถุง (100 กก.)',
+          callBtn: 'โทรหาฝ่ายขาย',
+          lineBtn: 'แชท LINE',
+          locTitle: 'ที่ตั้งโรงงานสยามฟีดแอนด์ฟู้ดส์',
+          locAddr: '85/198 ม.9 ต.บางเลน อ.บางใหญ่ จ.นนทบุรี 11140',
+          locTel: 'โทร. 02-0408244 • เปิดบริการ 06:00–17:00 น.',
+          backBtn: 'กลับไปเลือกสินค้าเพิ่มเติม'
+        },
+        en: {
+          pageTitle: 'Quote Request Sent',
+          companyName: 'Siam Feed & Foods Co., Ltd.',
+          refLabel: 'Quote Reference No.',
+          statusBadge: 'Submitted',
+          nextStepLabel: 'Next Step',
+          nextStepValue: 'Sales will call back within 15 mins',
+          dateLabel: 'Price Date',
+          dateValue: '3 Dec 2026',
+          contactLabel: 'Contact Person',
+          phoneLabel: 'Callback Phone',
+          bags: 'bags',
+          totalLabel: 'Est. 10 bags (100 kg)',
+          callBtn: 'Call Sales',
+          lineBtn: 'LINE Chat',
+          locTitle: 'Siam Feed & Foods Factory',
+          locAddr: '85/198 Moo 9, Bang Len, Bang Yai, Nonthaburi 11140',
+          locTel: 'Tel. 02-0408244 • Open 06:00–17:00',
+          backBtn: 'Browse More Products'
+        },
+        mm: {
+          pageTitle: 'ဈေးနှုန်းတောင်းဆိုမှု အတည်ပြုပြီး',
+          companyName: 'Siam Feed & Foods Co., Ltd.',
+          refLabel: 'ဈေးနှုန်းတောင်းဆိုမှု အမှတ်စဉ်',
+          statusBadge: 'ပေးပို့ပြီး',
+          nextStepLabel: 'နောက်တစ်ဆင့်',
+          nextStepValue: 'အရောင်းဌာနမှ ၁၅ မိနစ်အတွင်း ပြန်ဆက်သွယ်မည်',
+          dateLabel: 'ဈေးနှုန်းရက်စွဲ',
+          dateValue: '၃ ဒီဇင်ဘာ ၂၀၂၆',
+          contactLabel: 'ဆက်သွယ်ရန်',
+          phoneLabel: 'ဖုန်းနံပါတ်',
+          bags: 'အိတ်',
+          totalLabel: 'ခန့်မှန်း ၁၀ အိတ် (၁၀၀ kg)',
+          callBtn: 'အရောင်းဌာနသို့ ဖုန်းခေါ်ရန်',
+          lineBtn: 'LINE ဖြင့်ဆက်သွယ်ရန်',
+          locTitle: 'Siam Feed & Foods စက်ရုံတည်နေရာ',
+          locAddr: '85/198 Moo 9, Bang Len, Bang Yai, Nonthaburi 11140',
+          locTel: 'ဖုန်း 02-0408244 • ဖွင့်ချိန် 06:00–17:00',
+          backBtn: 'ကုန်ပစ္စည်းထပ်မံကြည့်ရှုရန်'
+        }
+      };
+
+      function applyLang(lang) {
+        var t = i18n[lang];
+        document.documentElement.lang = lang === 'mm' ? 'my' : lang;
+        document.getElementById('page-title').textContent = t.pageTitle;
+        document.getElementById('company-name').textContent = t.companyName;
+        document.getElementById('ref-label').textContent = t.refLabel;
+        document.getElementById('status-badge-text').textContent = t.statusBadge;
+        document.getElementById('next-step-label').textContent = t.nextStepLabel;
+        document.getElementById('next-step-value').textContent = t.nextStepValue;
+        document.getElementById('date-label').textContent = t.dateLabel;
+        document.getElementById('date-value').textContent = t.dateValue;
+        document.getElementById('contact-label').textContent = t.contactLabel;
+        document.getElementById('phone-label').textContent = t.phoneLabel;
+        document.getElementById('item-1-qty').textContent = '5 ' + t.bags;
+        document.getElementById('item-2-qty').textContent = '3 ' + t.bags;
+        document.getElementById('item-3-qty').textContent = '2 ' + t.bags;
+        document.getElementById('total-label').textContent = t.totalLabel;
+        document.getElementById('call-btn-label').textContent = t.callBtn;
+        document.getElementById('line-btn-label').textContent = t.lineBtn;
+        document.getElementById('loc-title').textContent = t.locTitle;
+        document.getElementById('loc-addr').textContent = t.locAddr;
+        document.getElementById('loc-tel').textContent = t.locTel;
+        document.getElementById('back-btn-label').textContent = t.backBtn;
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang');
+          document.querySelectorAll('.lang-btn').forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm bg-brand-gold text-on-brand-gold transition-colors duration-state-change'
+              : 'lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change';
+          });
+          applyLang(lang);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

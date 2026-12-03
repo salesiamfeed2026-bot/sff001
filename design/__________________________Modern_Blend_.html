@@ -1,0 +1,613 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สั่งซื้อสินค้าหน้าโรงงาน (Modern) — สยามฟีดแอนด์ฟู้ดส์</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4ceed5b01f10ed78===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-gold': '#F5C400',
+        'on-brand-gold': '#1C1917',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F7F5',
+        'light-on-background': '#1C1917',
+        'light-surface': '#F8F7F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F1ED',
+        'light-surface-container': '#ECE9E4',
+        'light-surface-container-high': '#E4E0D9',
+        'light-on-surface': '#1C1917',
+        'light-on-surface-variant': '#57534E',
+        'light-outline': '#78716C',
+        'light-outline-variant': '#E7E5E4',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFDDD9',
+        'dark-secondary': '#FCD34D',
+        'dark-on-secondary': '#451A03',
+        'dark-secondary-container': '#78350F',
+        'dark-on-secondary-container': '#FEF3C7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171412',
+        'dark-on-background': '#F5F5F4',
+        'dark-surface': '#171412',
+        'dark-surface-container-lowest': '#1F1B18',
+        'dark-surface-container-low': '#26211E',
+        'dark-surface-container': '#2E2824',
+        'dark-surface-container-high': '#38312C',
+        'dark-on-surface': '#F5F5F4',
+        'dark-on-surface-variant': '#D6D3D1',
+        'dark-outline': '#A8A29E',
+        'dark-outline-variant': '#44403C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col pb-28">
+
+    <!-- Premium Brand Hero Header -->
+    <header class="bg-light-primary text-light-on-primary rounded-b-xl shadow-md">
+      <div class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9b_brejTr_aCyrqikdArZAB_gdVZ9PEwIUdbFXvUfhsngiip0HnEfODoBCbovGlJRsBJerymGbuXt7puNIHi52ZW23X0mOjCUw4F5nCcNpglFRPKPpx7_XyHYLRT8f1-ykVmhjCXwCqWRtu7en1OZ4HOvD_8fuJrTz4p9pM66_jtD9yujTDbXQXEfkH6ei9QYxyNwiIcX-Zld44urINaQW2ASehquTDs89POXZCphmiMvU3bBxB8yTqoO" alt="โลโก้ไก่นำโชค สยามฟีดแอนด์ฟู้ดส์" class="w-12 h-12 rounded-full object-cover border-2 border-brand-gold shrink-0" data-stitch-original-src="19724e1a74fdc6cf===../../uploads/logo1_1-31c1f8.jpg">
+          <div class="min-w-0">
+            <h1 id="brand-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary leading-tight">
+              สยามฟีดแอนด์ฟู้ดส์
+            </h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-sm text-brand-gold" aria-hidden="true">verified</span>
+              <span id="brand-subtitle-text">ไก่นำโชค • ราคาส่งหน้าโรงงาน</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Language Switcher -->
+        <div role="group" aria-label="เลือกภาษา" class="inline-flex items-center bg-light-primary-container rounded-full p-gutter-xs shrink-0">
+          <button type="button" data-lang="th" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm bg-brand-gold text-on-brand-gold transition-colors duration-state-change">
+            ไทย
+          </button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">
+            EN
+          </button>
+          <button type="button" data-lang="mm" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">
+            မြန်မာ
+          </button>
+        </div>
+      </div>
+
+      <!-- Factory Info + Search Bar -->
+      <div class="px-page-margin pb-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm bg-light-primary-container/70 rounded-md px-gutter-md py-gutter-sm">
+          <span id="pickup-info" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">
+            บางเลน บางใหญ่ • ช่องโหลด 1–4
+          </span>
+          <span id="date-badge" data-design-text-token="label-sm" class="font-label text-label-sm bg-brand-gold text-on-brand-gold px-gutter-sm py-gutter-xs rounded-sm shrink-0 tabular-nums">
+            3 ธ.ค. 2569
+          </span>
+        </div>
+
+        <div class="relative">
+          <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="search-input" type="search" placeholder="ค้นหาสินค้า เช่น อกคู่, ปีกกลาง, น่อง, ตับ..." aria-label="ค้นหารายการสินค้า" class="w-full bg-light-surface-container-lowest border-0 rounded-md pl-10 pr-gutter-md py-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-outline shadow-sm focus:ring-2 focus:ring-brand-gold">
+        </div>
+      </div>
+    </header>
+
+    <!-- Sticky Category Pills -->
+    <nav aria-label="หมวดหมู่สินค้า" class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+      <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-category="all" type="button" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="chip-label">ทั้งหมด</span>
+      </button>
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" data-category="drop" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs bg-success-container text-on-success-container px-gutter-md py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_down</span>
+        <span data-design-text-token="label-lg" class="chip-label">ราคาลดลง</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="grade-a" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="chip-label">ชิ้นส่วนชำแหละ</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="large" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="chip-label">คัดใหญ่</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="offal" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="chip-label">เครื่องใน</span>
+      </button>
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="grade-b" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="chip-label">เกรด B</span>
+      </button>
+    </nav>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl flex-1">
+
+      <!-- Today's Price Drops Horizontal Carousel -->
+      <section id="drops-section" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="drops-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-lg-mobile text-success" aria-hidden="true">local_fire_department</span>
+            <span id="drops-heading-text">ราคาลดลงวันนี้</span>
+          </h2>
+          <span id="drops-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-success">4 รายการพิเศษ</span>
+        </div>
+
+        <div id="drops-carousel" class="flex items-stretch gap-gutter-md overflow-x-auto no-scrollbar pb-gutter-xs">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Collapsible 2-Column Category Sections -->
+      <div id="product-list" class="flex flex-col gap-gutter-lg">
+        <!-- Rendered by JS -->
+      </div>
+
+    </main>
+
+    <!-- Floating Bottom Quote Summary Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 flex justify-center pointer-events-none px-page-margin pb-gutter-md">
+      <div class="w-full max-w-md bg-light-on-surface text-light-surface-container-lowest rounded-lg px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md pointer-events-auto shadow-xl">
+        <div class="min-w-0">
+          <p id="summary-line" data-design-text-token="body-sm" class="font-body text-body-sm text-light-outline-variant tabular-nums">
+            เลือกแล้ว 10 ถุง (100 กก.)
+          </p>
+          <p data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-brand-gold tabular-nums leading-tight">
+            ฿<span id="summary-total">6,910</span>
+          </p>
+        </div>
+
+        <a href="../order-checkout/OrderCheckout.html" id="checkout-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change px-gutter-lg py-gutter-md rounded-DEFAULT font-label text-label-lg shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">request_quote</span>
+          <span id="checkout-label" data-design-text-token="label-lg">ขอใบเสนอราคา</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="3b80e29498438910===../../images/chicken_whole.jpg|||3b80e29498438910===../../images/chicken_whole.jpg|||3b80e29498438910===../../images/chicken_whole.jpg|||3b80e29498438910===../../images/chicken_whole.jpg|||3b80e29498438910===../../images/chicken_whole.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||3b80e29498438910===../../images/chicken_whole.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||e20430b28406649d===../../images/chicken_breast.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||de15da1821db62d9===../../images/chicken_wings.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a063a0b3359e4500===../../images/chicken_drumstick.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||a3c2e88af9d3fafb===../../images/chicken_feet.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg|||c381f52e20435b71===../../images/chicken_offal.jpg">
+    (function () {
+      var currentLang = 'th';
+      var openGroups = { 'grade-a': true, 'large': false, 'offal': false, 'grade-b': false };
+
+      var i18n = {
+        th: {
+          brandTitle: 'สยามฟีดแอนด์ฟู้ดส์',
+          brandSubtitle: 'ไก่นำโชค • ราคาส่งหน้าโรงงาน',
+          pickupInfo: 'บางเลน บางใหญ่ • ช่องโหลด 1–4',
+          dateBadge: '3 ธ.ค. 2569',
+          searchPlaceholder: 'ค้นหาสินค้า เช่น อกคู่, ปีกกลาง, น่อง, ตับ...',
+          dropsHeading: 'ราคาลดลงวันนี้',
+          dropsSub: '4 รายการพิเศษ',
+          chips: { all: 'ทั้งหมด', drop: 'ราคาลดลง', 'grade-a': 'ชิ้นส่วนชำแหละ', large: 'คัดใหญ่', offal: 'เครื่องใน', 'grade-b': 'เกรด B' },
+          categories: { 'grade-a': 'ชิ้นส่วนชำแหละ (เกรด A)', large: 'รายการสินค้าคัดใหญ่', offal: 'รายการเครื่องใน', 'grade-b': 'รายการสินค้าเกรด B' },
+          itemsUnit: 'รายการ',
+          kgBag: 'กก./ถุง',
+          perKg: '฿/กก.',
+          perBag: 'ถุงละ',
+          priceDrop: 'ลดราคา',
+          emptyText: 'ไม่พบสินค้าที่ค้นหา',
+          selectedPrefix: 'เลือกแล้ว',
+          bagsUnit: 'ถุง',
+          kgUnit: 'กก.',
+          checkoutLabel: 'ขอใบเสนอราคา'
+        },
+        en: {
+          brandTitle: 'Siam Feed & Foods',
+          brandSubtitle: 'Lucky Chicken • Factory Direct',
+          pickupInfo: 'Bang Len, Bang Yai • Bays 1–4',
+          dateBadge: '3 Dec 2026',
+          searchPlaceholder: 'Search cuts e.g. breast, wing, drumstick...',
+          dropsHeading: "Today's Price Drops",
+          dropsSub: '4 special cuts',
+          chips: { all: 'All', drop: 'Price Drop', 'grade-a': 'Fresh Cuts', large: 'Large Grade', offal: 'Offal', 'grade-b': 'Grade B' },
+          categories: { 'grade-a': 'Fresh Chicken Cuts (Grade A)', large: 'Large Selected Cuts', offal: 'Chicken Offal', 'grade-b': 'Grade B Cuts' },
+          itemsUnit: 'items',
+          kgBag: 'kg/bag',
+          perKg: '฿/kg',
+          perBag: 'Bag',
+          priceDrop: 'Drop',
+          emptyText: 'No matching products found',
+          selectedPrefix: 'Selected',
+          bagsUnit: 'bags',
+          kgUnit: 'kg',
+          checkoutLabel: 'Request Quote'
+        },
+        mm: {
+          brandTitle: 'Siam Feed & Foods',
+          brandSubtitle: 'Lucky Chicken • စက်ရုံတိုက်ရိုက်ဈေး',
+          pickupInfo: 'ဘန်လိန်း၊ ဘန်ယိုင် • ဂိတ် ၁–၄',
+          dateBadge: '၃ ဒီဇင်ဘာ ၂၀၂၆',
+          searchPlaceholder: 'ကြက်သားရှာရန် ဥပမာ- ရင်ပုံ၊ အတောင်ပံ...',
+          dropsHeading: 'ယနေ့ဈေးကျပစ္စည်းများ',
+          dropsSub: 'အထူး ၄ မျိုး',
+          chips: { all: 'အားလုံး', drop: 'ဈေးကျ', 'grade-a': 'ကြက်သားအစိတ်အပိုင်း', large: 'အကြီးစား', offal: 'ကလီစာ', 'grade-b': 'Grade B' },
+          categories: { 'grade-a': 'ကြက်သားအစိတ်အပိုင်း (Grade A)', large: 'အထူးရွေးချယ် အကြီးစား', offal: 'ကြက်ကလီစာ', 'grade-b': 'Grade B အစိတ်အပိုင်း' },
+          itemsUnit: 'မျိုး',
+          kgBag: 'kg/အိတ်',
+          perKg: '฿/kg',
+          perBag: '၁ အိတ်',
+          priceDrop: 'ဈေးကျ',
+          emptyText: 'ရှာဖွေသော ကုန်ပစ္စည်း မတွေ့ပါ',
+          selectedPrefix: 'ရွေးချယ်ပြီး',
+          bagsUnit: 'အိတ်',
+          kgUnit: 'kg',
+          checkoutLabel: 'ဈေးနှုန်းတောင်းမည်'
+        }
+      };
+
+      var categoryOrder = ['grade-a', 'large', 'offal', 'grade-b'];
+
+      var products = [
+        { id: 'c4', sku: 'T-ไก่ C4', name: { th: 'T-ไก่ C4', en: 'Whole Chicken C4', mm: 'ကြက်တစ်ကောင်လုံး C4' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 61, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'c5', sku: 'T-ไก่ C5', name: { th: 'T-ไก่ C5', en: 'Whole Chicken C5', mm: 'ကြက်တစ်ကောင်လုံး C5' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 62, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'c6', sku: 'T-ไก่ C6', name: { th: 'T-ไก่ C6', en: 'Whole Chicken C6', mm: 'ကြက်တစ်ကောင်လုံး C6' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 63, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'c7', sku: 'T-ไก่ C7', name: { th: 'T-ไก่ C7', en: 'Whole Chicken C7', mm: 'ကြက်တစ်ကောင်လုံး C7' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 57, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'c8', sku: 'T-ไก่ C8', name: { th: 'T-ไก่ C8', en: 'Whole Chicken C8', mm: 'ကြက်တစ်ကောင်လုံး C8' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 57, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'breast-pair', sku: 'T-เนื้ออกคู่ 10 KG/ถุง', name: { th: 'T-เนื้ออกคู่ 10 KG', en: 'Chicken Breast Pair', mm: 'ကြက်ရင်ပုံသား (အစုံ)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 10, pricePerKg: 64, category: 'grade-a', priceDrop: true, qty: 5 },
+        { id: 'breast-sbb', sku: 'T-เนื้ออก SBB 10 KG/ถุง', name: { th: 'T-เนื้ออก SBB 10 KG', en: 'Boneless Breast SBB', mm: 'အရိုးမဲ့ ကြက်ရင်ပုံ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 10, pricePerKg: 74, category: 'grade-a', priceDrop: true, qty: 0 },
+        { id: 'teng-sbb', sku: 'T-ตึง SBB 5 KG/ถุง', name: { th: 'T-ตึง SBB 5 KG', en: 'Trimmed Breast SBB', mm: 'ကြက်ရင်ပုံ SBB (5kg)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 5, pricePerKg: 75, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'tenderloin', sku: 'T-สันใน 10 KG/ถุง', name: { th: 'T-สันใน 10 KG', en: 'Chicken Tenderloin', mm: 'ကြက်အတွင်းသား' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 10, pricePerKg: 86, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'wing-upper', sku: 'T-ปีกบน 10 KG/ถุง', name: { th: 'T-ปีกบน 10 KG', en: 'Upper Wing', mm: 'ကြက်တောင်ပံအရင်း' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 75, category: 'grade-a', priceDrop: true, qty: 3 },
+        { id: 'wing-end', sku: 'T-ปีกปลาย 10 KG/ถุง', name: { th: 'T-ปีกปลาย 10 KG', en: 'Wing Tip', mm: 'ကြက်တောင်ပံဖျား' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 98, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'wing-mid', sku: 'T-ปีกกลาง 10 KG/ถุง', name: { th: 'T-ปีกกลาง 10 KG', en: 'Mid Wing', mm: 'ကြက်တောင်ပံအလယ်' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 120, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'wing-tip-sm', sku: 'T-ปลายปีก 10 KG/ถุง', name: { th: 'T-ปลายปีก 10 KG', en: 'Winglet Tip', mm: 'တောင်ပံအဖျားသေး' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 13, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'wing-full', sku: 'T-ปีกเต็ม 10 KG/ถุง', name: { th: 'T-ปีกเต็ม 10 KG', en: 'Full Chicken Wing', mm: 'ကြက်တောင်ပံအပြည့်' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 85, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'drumstick', sku: 'T-น่อง 10 KG/ถุง', name: { th: 'T-น่อง 10 KG', en: 'Chicken Drumstick', mm: 'ကြက်ပေါင်ရင်း' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 73, category: 'grade-a', priceDrop: true, qty: 2 },
+        { id: 'thigh', sku: 'T-สะโพก 10 KG/ถุง', name: { th: 'T-สะโพก 10 KG', en: 'Chicken Thigh', mm: 'ကြက်ပေါင်သား' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 88, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'leg-quarter', sku: 'T-น่องติดสะโพก 10 KG/ถุง', name: { th: 'T-น่องติดสะโพก', en: 'Leg Quarter', mm: 'ကြက်ပေါင်တစ်ခြမ်း' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 82, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'carcass', sku: 'T-โครง 10 KG/ถุง', name: { th: 'T-โครง 10 KG', en: 'Chicken Carcass', mm: 'ကြက်အရိုး' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBiGQEuUvmg8FPUJzToQSMo3jFh7wiZeG1N2Mvlv0FAQvRLpN6b50zw-HoSCXJjSfKvArd0xGOSIvEohJl_IBz3Qk8EDd9-hp6MdQ2aWwuIPsdRvOz4zGk7hpUTv6jSdeqIyuFcveP0CIvp6WRBC5DG1-tJ8arlojBQRYtvZDIRQd4BtkF4SwUb_OvlrxSctkxRfeoi8bCS2dJXM9WRaknOYqRWw_RK2z7kudWc5kRqqlJ-DwudSmI', packKg: 10, pricePerKg: 13, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'feet-aa', sku: 'T-ขาซีAA 10 KG/ถุง', name: { th: 'T-ขาซีAA 10 KG', en: 'Chicken Feet AA', mm: 'ကြက်ခြေထောက် AA' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 38, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'feet-a', sku: 'T-ขาซีA 10 KG/ถุง', name: { th: 'T-ขาซีA 10 KG', en: 'Chicken Feet A', mm: 'ကြက်ခြေထောက် A' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 37, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'joint-short', sku: 'T-ข้อสั้น 10 KG/ถุง', name: { th: 'T-ข้อสั้น 10 KG', en: 'Short Knee', mm: 'ကြက်ဒူးဆစ် (အတို)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 11, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'joint-full', sku: 'T-ข้อเต็ม 10 KG/ถุง', name: { th: 'T-ข้อเต็ม 10 KG', en: 'Full Knee', mm: 'ကြက်ဒူးဆစ် (အပြည့်)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 15, category: 'grade-a', priceDrop: false, qty: 0 },
+        { id: 'feet-b-full', sku: 'T-ขาบี 10KG/ถุง (ขาเต็ม)', name: { th: 'T-ขาบี (ขาเต็ม)', en: 'Full Feet (B)', mm: 'ကြက်ခြေထောက်အပြည့်' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 39, category: 'grade-a', priceDrop: false, qty: 0 },
+
+        { id: 'wing-tip-lg', sku: 'T-ปีกปลายคัดใหญ่ 5 KG/ถุง', name: { th: 'T-ปีกปลายคัดใหญ่', en: 'Large Wing Tip', mm: 'တောင်ပံဖျား (အကြီး)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 5, pricePerKg: 101, category: 'large', priceDrop: false, qty: 0 },
+        { id: 'feet-lg', sku: 'T-ขาซีคัดใหญ่ 5 KG/ถุง', name: { th: 'T-ขาซีคัดใหญ่', en: 'Large Chicken Feet', mm: 'ကြက်ခြေထောက် (အကြီး)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 5, pricePerKg: 42, category: 'large', priceDrop: false, qty: 0 },
+
+        { id: 'offal-deung', sku: 'T-เครื่องในดึงดี 5 KG/ถุง', name: { th: 'T-เครื่องในดึงดี', en: 'Clean Mixed Offal', mm: 'ကြက်ကလီစာစုံ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 16, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'offal-split', sku: 'T-เครื่องในผ่าไก่ชำแหละ', name: { th: 'T-เครื่องในผ่า', en: 'Split Mixed Offal', mm: 'ကြက်ကလီစာ (ခွဲပြီး)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 31, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'blood', sku: 'T-เลือด 10 ก้อน/ถุง', name: { th: 'T-เลือด 10 ก้อน', en: 'Chicken Blood', mm: 'ကြက်သွေးခဲ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 10, pricePerKg: 3, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'liver', sku: 'T-ตับ 5 KG/ถุง', name: { th: 'T-ตับ 5 KG', en: 'Chicken Liver', mm: 'ကြက်အသည်း' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 72, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'liver-heart', sku: 'T-ตับติดหัวใจ 5KG/ถุง', name: { th: 'T-ตับติดหัวใจ', en: 'Liver & Heart', mm: 'အသည်းနှင့်နှလုံး' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 66, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'gizzard', sku: 'T-กึ๋นผ่า 5 KG/ถุง', name: { th: 'T-กึ๋นผ่า 5 KG', en: 'Split Gizzard', mm: 'ကြက်အမြစ် (ခွဲပြီး)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 30, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'gizzard-whole', sku: 'T-กึ๋นเม็ด 5 KG/ถุง', name: { th: 'T-กึ๋นเม็ด 5 KG', en: 'Whole Gizzard', mm: 'ကြက်အမြစ်အလုံး' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 7, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'heart', sku: 'T-หัวใจ 5 KG/ถุง', name: { th: 'T-หัวใจ 5 KG', en: 'Chicken Heart', mm: 'ကြက်နှလုံး' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 21, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'fat-offal', sku: 'T-มันเครื่องใน 5 KG/ถุง', name: { th: 'T-มันเครื่องใน', en: 'Offal Fat', mm: 'ကလီစာအဆီ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 31, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'fat-belly', sku: 'T-มันช่องท้อง 5 KG/ถุง', name: { th: 'T-มันช่องท้อง', en: 'Abdominal Fat', mm: 'ဝမ်းဗိုက်အဆီ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 31, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'intestine-frz', sku: 'T-ไส้ลวกฟรีส 1 KG.x5 ถุง', name: { th: 'T-ไส้ลวกฟรีส', en: 'Frozen Intestine', mm: 'အေးခဲ ကြက်အူ' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 2, pricePerKg: 42, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'tendon-frz', sku: 'T-เอ็นแก้วฟรีส 1 KGx10', name: { th: 'T-เอ็นแก้วฟรีส', en: 'Frozen Tendon', mm: 'အေးခဲ ကြက်အရွတ်' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 1, pricePerKg: 87, category: 'offal', priceDrop: false, qty: 0 },
+        { id: 'ankle-frz', sku: 'T-เอ็นข้อยาว 1 KGx10 ฟรีส', name: { th: 'T-เอ็นข้อยาวฟรีส', en: 'Long Tendon', mm: 'အေးခဲ ခြေအရွတ်' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 1, pricePerKg: 42, category: 'offal', priceDrop: false, qty: 0 },
+
+        { id: 'breast-b', sku: 'T-เนื้ออกช้ำ 10 KG/ถุง', name: { th: 'T-เนื้ออกช้ำ', en: 'Breast (Grade B)', mm: 'ရင်ပုံ (Grade B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 10, pricePerKg: 62, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'tender-b', sku: 'T-สันในช้ำ 10 KG/ถุง', name: { th: 'T-สันในช้ำ', en: 'Tender (Grade B)', mm: 'အတွင်းသား (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDYCxjDX62IM2yr6HIqbqUGF2p8J86I0gc2BZg2eT5wF6rq7DdWMORF2ruHEKHlwaI0VdTk732EkREQ63MEJveGqBMjgMkoGVcD77oCu6tLmYktIdh1T-cEsL7f1PSPVE9hEOb1Otlp_LYvi9fzxxLKIFzTXPt_FwNFqaFVY9BWCJe_iUrVIkWSxpSXbbqlMuXEkVmU-J1c6x2zpvWjnyakZTXjC790pjFoD5z3OPUf16smyinimqfzoA', packKg: 10, pricePerKg: 73, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'wing-upper-b', sku: 'T-ปีกบนช้ำ 10 KG/ถุง', name: { th: 'T-ปีกบนช้ำ', en: 'Upper Wing (B)', mm: 'တောင်ပံအရင်း (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 61, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'wing-end-b', sku: 'T-ปีกปลายช้ำ 10 KG/ถุง', name: { th: 'T-ปีกปลายช้ำ', en: 'Wing Tip (B)', mm: 'တောင်ပံဖျား (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 69, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'wing-sm-b', sku: 'T-ปลายปีกช้ำ 10 KG/ถุง', name: { th: 'T-ปลายปีกช้ำ', en: 'Winglet (B)', mm: 'တောင်ပံသေး (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQjEykUQkbNJTnNULgAS4nqELLrz3GyvPsRgbvhSCEePE7pigiB1MFnivPnngRzv5DRmlqjmvBDolF2JiQbrbuFJVM_VgLCNrzFgpBrCHWh0uipy2bqxXKSYr8lDwt1iSFq7ReeEDze7gHQK-1JQaqPBX4YYWYL5NGTOE17JZfjZVow8Tcghp1L7wkGaNQtYzcHU3p4YR1tNEaM4nZjmnRyTfZmAh1POb5TKBPam-8yAklfGlCc2sb', packKg: 10, pricePerKg: 9, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'drumstick-b', sku: 'T-น่องช้ำ 10 KG/ถุง', name: { th: 'T-น่องช้ำ', en: 'Drumstick (B)', mm: 'ပေါင်ရင်း (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 65, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'thigh-b', sku: 'T-สะโพกช้ำ 10 KG/ถุง', name: { th: 'T-สะโพกช้ำ', en: 'Thigh (B)', mm: 'ပေါင်သား (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 80, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'leg-q-b1', sku: 'T-นส.ช้ำ 10 KG/ถุง', name: { th: 'T-นส.ช้ำ', en: 'Leg Qtr (B1)', mm: 'ပေါင်ခြမ်း (B1)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 71, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'leg-q-b2', sku: 'T-นส. B 10 KG/ถุง', name: { th: 'T-นส. B', en: 'Leg Qtr (B2)', mm: 'ပေါင်ခြမ်း (B2)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqdYNMCM6mFo3aQrA9HjY1w4gavUJwk7iyKBTL__0q4XjZqHAU8NH08FjwC0btuRx-PjmHuZQTDce2KuuX7LfPAQm2Hy2Wsd1O9TYK2NhHlBR8XoguToifgduSa4UKtRfT8B7FVwT3ccqCXhnKcQ1VyExf4dBkYVarHtsWQx5RYJZREF7iMU7qhIEuS87lpHqZmoTYbPJzM6BIohKVT0tG1uymmJALGKhgeIR5nMOnEyfEDty1Um7pKwkC', packKg: 10, pricePerKg: 75, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'feet-b', sku: 'T-ขาซีเกรดB 10 KG/ถุง', name: { th: 'T-ขาซีเกรดB', en: 'Feet (Grade B)', mm: 'ခြေထောက် (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 18, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'joint-b', sku: 'T-ข้อสั้นเกรด B 10 KG/ถุง', name: { th: 'T-ข้อสั้น B', en: 'Knee (Grade B)', mm: 'ဒူးဆစ် (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCa_3tcX-ebKerjsiONEJrY0boAi6bhw_5suWNbPse45_ZqvEGEBO4xTZxekcQ6T6EiYdbxhdST4ZGUzhDei-yNTxS7BtQ1563dG_svkXCD6xNXZsHC8jWPX5kuTzglkjYTpd4JjFNT8DbHq4TE7-AJttRXRvs6I8Tl7QtCW6HZbRndSC65ldfJft87xc7N3qRfLT33Ow_6ez125DANKHjdK-iH0-zlo1s0Vvn8AS3aImrw6kIMYg', packKg: 10, pricePerKg: 9, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'liver-soft-b', sku: 'T-ตับเละ 5 KG/ถุง', name: { th: 'T-ตับเละ', en: 'Soft Liver (B)', mm: 'အသည်းပျော့ (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 26, category: 'grade-b', priceDrop: false, qty: 0 },
+        { id: 'liver-b', sku: 'T-ตับเกรด B 5 KG/ถุง', name: { th: 'T-ตับเกรด B', en: 'Liver (Grade B)', mm: 'အသည်း (B)' }, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7r9JrfVwdwPDA_avesGdN-XbQpcEmgnHSOjYr9QJhtWkhlVs3O3o7fHfy4KZ1nKpsoVgoUz9Om-PiFLoxig3niet0R6oC6kh7NoF12picv6fPHNJ3ERxzTrGADEr7l2PdTTuJ1ORiX58hjeDSgsJOzt9p97ZYIg79zC7Jb1jxvrXZIP4nidK0cEUKgpVq-0r4e-FYJ57IsVnQ58cQwOZEfWw6s-hRL1G64kPPUHkxxmZTMgyZLieF', packKg: 5, pricePerKg: 39, category: 'grade-b', priceDrop: false, qty: 0 }
+      ];
+
+      var activeCategory = 'all';
+      var searchQuery = '';
+
+      function fmt(n) {
+        return n.toLocaleString('en-US');
+      }
+
+      function applyLanguage() {
+        var t = i18n[currentLang];
+        document.documentElement.lang = currentLang === 'mm' ? 'my' : currentLang;
+        document.getElementById('brand-title').textContent = t.brandTitle;
+        document.getElementById('brand-subtitle-text').textContent = t.brandSubtitle;
+        document.getElementById('pickup-info').textContent = t.pickupInfo;
+        document.getElementById('date-badge').textContent = t.dateBadge;
+        document.getElementById('search-input').placeholder = t.searchPlaceholder;
+        document.getElementById('drops-heading-text').textContent = t.dropsHeading;
+        document.getElementById('drops-sub').textContent = t.dropsSub;
+        document.getElementById('checkout-label').textContent = t.checkoutLabel;
+
+        document.querySelectorAll('.filter-chip').forEach(function (chip) {
+          var cat = chip.getAttribute('data-category');
+          var lbl = chip.querySelector('.chip-label');
+          if (lbl && t.chips[cat]) lbl.textContent = t.chips[cat];
+        });
+
+        updateSummary();
+        renderDrops();
+        renderProducts();
+      }
+
+      function updateSummary() {
+        var t = i18n[currentLang];
+        var bags = 0;
+        var kg = 0;
+        var total = 0;
+        products.forEach(function (p) {
+          bags += p.qty;
+          kg += p.qty * p.packKg;
+          total += p.qty * p.packKg * p.pricePerKg;
+        });
+        document.getElementById('summary-line').textContent =
+          t.selectedPrefix + ' ' + fmt(bags) + ' ' + t.bagsUnit + ' (' + fmt(kg) + ' ' + t.kgUnit + ')';
+        document.getElementById('summary-total').textContent = fmt(total);
+      }
+
+      function renderDrops() {
+        var t = i18n[currentLang];
+        var dropsSec = document.getElementById('drops-section');
+        if (activeCategory !== 'all' || searchQuery) {
+          dropsSec.classList.add('hidden');
+          return;
+        }
+        dropsSec.classList.remove('hidden');
+
+        var drops = products.filter(function (p) { return p.priceDrop; });
+        var carousel = document.getElementById('drops-carousel');
+        carousel.innerHTML = drops.map(function (p) {
+          return (
+            '<article class="w-40 shrink-0 bg-light-surface-container-lowest rounded-lg shadow-sm border border-light-outline-variant overflow-hidden flex flex-col justify-between">' +
+              '<div class="relative">' +
+                '<img src="' + p.img + '" alt="' + p.name[currentLang] + '" class="w-full h-24 object-cover">' +
+                '<span data-design-text-token="label-sm" class="absolute top-2 left-2 bg-success text-on-success px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm">' + t.priceDrop + ' ↓</span>' +
+              '</div>' +
+              '<div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">' +
+                '<div>' +
+                  '<h3 data-design-text-token="label-lg" class="font-title text-label-lg text-light-on-surface leading-snug">' + p.name[currentLang] + '</h3>' +
+                  '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + p.packKg + ' ' + t.kgBag + '</p>' +
+                '</div>' +
+                '<div class="flex items-center justify-between pt-gutter-xs">' +
+                  '<span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary tabular-nums">' + p.pricePerKg + ' <span class="font-body text-body-sm font-normal text-light-on-surface-variant">' + t.perKg + '</span></span>' +
+                  '<button type="button" data-action="inc" data-id="' + p.id + '" aria-label="Add ' + p.name[currentLang] + '" class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center hover:bg-light-primary-container">' +
+                    '<span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>' +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        carousel.querySelectorAll('button[data-action="inc"]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var item = products.find(function (p) { return p.id === btn.getAttribute('data-id'); });
+            if (item) {
+              item.qty = Math.min(999, item.qty + 1);
+              updateSummary();
+              renderProducts();
+            }
+          });
+        });
+      }
+
+      function renderGridCard(p, t) {
+        var bagPrice = p.packKg * p.pricePerKg;
+        var activeRing = p.qty > 0 ? 'ring-2 ring-light-primary' : 'border border-light-outline-variant';
+        var dropTag = p.priceDrop
+          ? '<span data-design-text-token="label-sm" class="absolute top-2 left-2 bg-success-container text-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm">' + t.priceDrop + '</span>'
+          : '';
+
+        return (
+          '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg shadow-sm ' + activeRing + ' overflow-hidden flex flex-col justify-between h-full">' +
+            '<div class="relative">' +
+              '<img src="' + p.img + '" alt="' + p.name[currentLang] + '" class="w-full h-28 object-cover">' +
+              dropTag +
+            '</div>' +
+            '<div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">' +
+              '<div>' +
+                '<h3 data-design-text-token="label-lg" class="font-title text-label-lg text-light-on-surface leading-snug">' + p.name[currentLang] + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + p.packKg + ' ' + t.kgBag + ' • ' + t.perBag + ' ' + fmt(bagPrice) + '฿</p>' +
+              '</div>' +
+              '<div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs">' +
+                '<span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary tabular-nums">' + p.pricePerKg + '<span class="font-body text-body-sm font-normal text-light-on-surface-variant">' + t.perKg + '</span></span>' +
+                '<div role="group" aria-label="' + p.name[currentLang] + '" data-component-id="stepper-standard" data-component-type="stepper" data-component-variant="standard" class="inline-flex items-center bg-light-surface-container-low rounded-full p-gutter-xs gap-gutter-xs">' +
+                  '<button type="button" data-action="dec" data-id="' + p.id + '" aria-label="Decrease" ' + (p.qty === 0 ? 'disabled' : '') + ' class="w-6 h-6 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center disabled:opacity-40">' +
+                    '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">remove</span>' +
+                  '</button>' +
+                  '<span data-design-text-token="label-sm" class="font-title text-label-sm text-light-on-surface tabular-nums w-5 text-center">' + p.qty + '</span>' +
+                  '<button type="button" data-action="inc" data-id="' + p.id + '" aria-label="Increase" class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">' +
+                    '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">add</span>' +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      function renderProducts() {
+        var t = i18n[currentLang];
+        var list = document.getElementById('product-list');
+        var q = searchQuery.toLowerCase();
+        var filtered = products.filter(function (p) {
+          var matchCat = activeCategory === 'all' || (activeCategory === 'drop' ? p.priceDrop : p.category === activeCategory);
+          var matchSearch = !q || p.sku.toLowerCase().indexOf(q) !== -1 || p.name.th.toLowerCase().indexOf(q) !== -1 || p.name.en.toLowerCase().indexOf(q) !== -1 || p.name.mm.toLowerCase().indexOf(q) !== -1;
+          return matchCat && matchSearch;
+        });
+
+        if (filtered.length === 0) {
+          list.innerHTML = '<div class="bg-light-surface-container-lowest rounded-lg p-gutter-xl text-center shadow-sm"><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">' + t.emptyText + '</p></div>';
+          return;
+        }
+
+        var html = '';
+        categoryOrder.forEach(function (catKey) {
+          var groupItems = filtered.filter(function (p) { return p.category === catKey; });
+          if (groupItems.length === 0) return;
+
+          var isOpen = activeCategory !== 'all' || !!searchQuery || openGroups[catKey];
+          var chevron = isOpen ? 'expand_less' : 'expand_more';
+
+          html += (
+            '<section class="flex flex-col gap-gutter-md">' +
+              '<button type="button" data-toggle-cat="' + catKey + '" aria-expanded="' + (isOpen ? 'true' : 'false') + '" class="cat-toggle w-full bg-light-surface-container-lowest rounded-md px-gutter-md py-gutter-md shadow-sm flex items-center justify-between gap-gutter-sm text-left">' +
+                '<div class="flex items-center gap-gutter-sm min-w-0">' +
+                  '<h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">' + t.categories[catKey] + '</h2>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded-full tabular-nums shrink-0">' + groupItems.length + ' ' + t.itemsUnit + '</span>' +
+                '</div>' +
+                '<span class="material-symbols-outlined text-headline-lg-mobile text-light-on-surface-variant shrink-0" aria-hidden="true">' + chevron + '</span>' +
+              '</button>' +
+              (isOpen ? '<div class="grid grid-cols-2 gap-gutter-md items-stretch">' + groupItems.map(function (p) { return renderGridCard(p, t); }).join('') + '</div>' : '') +
+            '</section>'
+          );
+        });
+
+        list.innerHTML = html;
+
+        list.querySelectorAll('.cat-toggle').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var cat = btn.getAttribute('data-toggle-cat');
+            openGroups[cat] = !openGroups[cat];
+            renderProducts();
+          });
+        });
+
+        list.querySelectorAll('button[data-action]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-id');
+            var action = btn.getAttribute('data-action');
+            var item = products.find(function (p) { return p.id === id; });
+            if (!item) return;
+            if (action === 'inc') item.qty = Math.min(999, item.qty + 1);
+            if (action === 'dec') item.qty = Math.max(0, item.qty - 1);
+            renderProducts();
+            updateSummary();
+          });
+        });
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentLang = btn.getAttribute('data-lang');
+          document.querySelectorAll('.lang-btn').forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm bg-brand-gold text-on-brand-gold transition-colors duration-state-change'
+              : 'lang-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-light-on-primary hover:text-brand-gold transition-colors duration-state-change';
+          });
+          applyLanguage();
+        });
+      });
+
+      document.querySelectorAll('.filter-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCategory = chip.getAttribute('data-category');
+          document.querySelectorAll('.filter-chip').forEach(function (c) {
+            var isSelected = c === chip;
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (c.getAttribute('data-category') === 'drop') {
+              c.className = isSelected
+                ? 'filter-chip inline-flex items-center gap-gutter-xs bg-success text-on-success px-gutter-md py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0'
+                : 'filter-chip inline-flex items-center gap-gutter-xs bg-success-container text-on-success-container px-gutter-md py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0';
+            } else {
+              c.className = isSelected
+                ? 'filter-chip inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0'
+                : 'filter-chip inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg whitespace-nowrap transition-colors duration-state-change shrink-0';
+            }
+          });
+          renderDrops();
+          renderProducts();
+        });
+      });
+
+      document.getElementById('search-input').addEventListener('input', function (e) {
+        searchQuery = e.target.value || '';
+        renderDrops();
+        renderProducts();
+      });
+
+      applyLanguage();
+    })();
+  </script>
+
+
+</body></html>

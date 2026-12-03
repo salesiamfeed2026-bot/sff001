@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #F5C400;
+  --color-on-brand-gold: #1C1917;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-light-primary: #A1000C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C81E1E;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #904D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FEF3C7;
+  --color-light-on-secondary-container: #78350F;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F8F7F5;
+  --color-light-on-background: #1C1917;
+  --color-light-surface: #F8F7F5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F1ED;
+  --color-light-surface-container: #ECE9E4;
+  --color-light-surface-container-high: #E4E0D9;
+  --color-light-on-surface: #1C1917;
+  --color-light-on-surface-variant: #57534E;
+  --color-light-outline: #78716C;
+  --color-light-outline-variant: #E7E5E4;
+
+  --font-display: "Prompt", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-headline: "Prompt", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-title: "Prompt", "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-body: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-label: "Noto Sans Thai", "Noto Sans Myanmar", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-default: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "สยามฟีดแอนด์ฟู้ดส์ — สั่งซื้อสินค้าหน้าโรงงาน",
+  "description": "ระบบสั่งซื้อชิ้นส่วนไก่ราคาส่งหน้าโรงงาน ขอใบเสนอราคา และแดชบอร์ดจัดการคำขอฝ่ายขาย บริษัท สยามฟีดแอนด์ฟู้ด จำกัด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
